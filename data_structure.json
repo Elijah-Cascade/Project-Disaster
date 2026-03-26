@@ -1,0 +1,11 @@
+{
+	"Loan Number":{"Length":10,"Justify":"L"},
+	"Disaster Name":{"Length":35,"Justify":"L"},
+	"Disaster Number":{"Length":10,"Justify":"L"},
+	"Disaster Type":{"Length":2,"Justify":"L"},
+	"Disaster Start Date":{"Length":8,"Justify":"L"},
+	"Disaster End Date":{"Length":8,"Justify":"L"},
+	"Individual Assistance":{"Length":1,"Justify":"L"},
+	"Public Assistance":{"Length":1,"Justify":"L"},
+	"Hazard Mitigation Assistance":{"Length":1,"Justify":"L"}
+}

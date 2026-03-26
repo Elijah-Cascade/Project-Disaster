@@ -1,0 +1,2206 @@
+{
+	"AL":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"AK":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"AZ":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"AR":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"CA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"AP":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"CO":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"CT":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"DE":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"DC":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"FL":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"AA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"GA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"HI":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"ID":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"IL":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"IN":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"IA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"KS":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"KY":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"LA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"ME":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MD":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MI":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MN":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MS":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MO":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MT":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NE":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NV":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NH":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NJ":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NM":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NY":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"AE":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NC":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"ND":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"OH":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"OK":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"OR":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"PA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"RI":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"SC":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"SD":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"TN":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"TX":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"UT":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"VT":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"VA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"WA":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"WV":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"WY":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"GU":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"Canada":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"OF":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"PR":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"VI":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"CZ":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"American Somoa":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"FM":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MH":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MP":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"PW":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"BC":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"AB":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"SK":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"MB":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"ON":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"QC":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NB":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NS":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"PE":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NL":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"NT":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	},
+	"YT":{
+		"EM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"DR":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		},
+		"FM":{
+			"Individual Assistance":true,
+			"Public Assistance":true,
+			"Hazard Mitigation Assistance":true,
+			"Block Foreclosure Referrals":true,
+			"Foreclosure Hold":true,
+			"Set Foreclosure Moratorium Flag":false,
+			"Set Hold for Breach":true
+		}
+	}
+}

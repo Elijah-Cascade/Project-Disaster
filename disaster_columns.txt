@@ -1,0 +1,17 @@
+report_date
+loan_number
+dis_occurrence
+dis_status
+dis_number
+dis_name
+dis_start
+dis_end
+dis_extended_end
+dis_loan_type
+dis_paid_to_date
+dis_applicant
+dis_prop_impact
+dis_work_impact
+dis_ind_assistance
+dis_pub_assistance
+dis_haz_mit_assistance
